@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="500" height="1000" xmlns="http://www.w3.org/2000/svg">
+    <!-- Styles -->
+    <style>
+        .box { fill: white; stroke: black; stroke-width: 2; }
+        .diamond { fill: white; stroke: black; stroke-width: 2; }
+        .arrow { stroke: black; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+        .text { font-family: Arial; font-size: 14px; text-anchor: middle; }
+    </style>
+
+    <!-- Arrow marker definition -->
+    <defs>
+        <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="black"/>
+        </marker>
+    </defs>
+
+    <!-- Title -->
+    <text x="250" y="40" class="text" style="font-size: 20px; font-weight: bold;">Work Flow Diagram</text>
+
+    <!-- Start -->
+    <circle cx="250" cy="80" r="25" class="box"/>
+    <text x="250" y="85" class="text">Start</text>
+
+    <!-- Initialize System -->
+    <rect x="175" y="130" width="150" height="50" class="box"/>
+    <text x="250" y="160" class="text">Initialize System</text>
+
+    <!-- Load Models -->
+    <rect x="175" y="220" width="150" height="50" class="box"/>
+    <text x="250" y="250" class="text">Load Models</text>
+
+    <!-- Upload Image -->
+    <rect x="175" y="310" width="150" height="50" class="box"/>
+    <text x="250" y="340" class="text">Upload Image</text>
+
+    <!-- Valid Image? -->
+    <path d="M 250 400 L 325 435 L 250 470 L 175 435 Z" class="diamond"/>
+    <text x="250" y="435" class="text">Valid Image?</text>
+
+    <!-- Process Image -->
+    <rect x="175" y="510" width="150" height="50" class="box"/>
+    <text x="250" y="540" class="text">Process Image</text>
+
+    <!-- Classification Success? -->
+    <path d="M 250 580 L 325 615 L 250 650 L 175 615 Z" class="diamond"/>
+    <text x="250" y="615" class="text">Classification</text>
+    <text x="250" y="630" class="text">Success?</text>
+
+    <!-- Analyze Results -->
+    <rect x="175" y="690" width="150" height="50" class="box"/>
+    <text x="250" y="720" class="text">Analyze Results</text>
+
+    <!-- Save Results -->
+    <path d="M 250 760 L 325 795 L 250 830 L 175 795 Z" class="diamond"/>
+    <text x="250" y="795" class="text">Save Results?</text>
+
+    <!-- Update UI -->
+    <rect x="175" y="870" width="150" height="50" class="box"/>
+    <text x="250" y="900" class="text">Update UI</text>
+
+    <!-- Export Results -->
+    <rect x="375" y="780" width="100" height="50" class="box"/>
+    <text x="425" y="810" class="text">Export CSV</text>
+
+    <!-- Arrows -->
+    <path d="M 250 105 L 250 130" class="arrow"/>
+    <path d="M 250 180 L 250 220" class="arrow"/>
+    <path d="M 250 270 L 250 310" class="arrow"/>
+    <path d="M 250 360 L 250 400" class="arrow"/>
+    <path d="M 250 470 L 250 510" class="arrow"/>
+    <path d="M 250 560 L 250 580" class="arrow"/>
+    <path d="M 250 650 L 250 690" class="arrow"/>
+    <path d="M 250 740 L 250 760" class="arrow"/>
+    <path d="M 250 830 L 250 870" class="arrow"/>
+    
+    <!-- Return arrows -->
+    <path d="M 175 435 L 100 435 L 100 335 L 175 335" class="arrow"/>
+    <path d="M 175 615 L 100 615 L 100 535 L 175 535" class="arrow"/>
+    
+    <!-- Export arrow -->
+    <path d="M 325 795 L 375 795" class="arrow"/>
+    
+    <!-- Return to UI arrow -->
+    <path d="M 425 830 L 425 895 L 325 895" class="arrow"/>
+</svg> 
